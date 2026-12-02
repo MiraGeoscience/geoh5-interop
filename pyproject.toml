@@ -24,7 +24,6 @@ readme = "README.rst"
 authors = [{ name = "Mira Geoscience", email = "support@mirageoscience.com" }]
 
 dynamic = ["version", "classifiers"]
-# version = "0.0.0.dev0"
 
 dependencies = [
     # Mira packages
