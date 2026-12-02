@@ -75,7 +75,7 @@ python = "3.14.*"
 # private PyPI index still needed to resolve non-published versions and unify with Conda packages
 # Authenticate for this private PyPI index first; see README-dev.rst.
 extra-index-urls = [
-    "https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple"
+    "https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple",
 ]
 
 [feature.mira-channels]
