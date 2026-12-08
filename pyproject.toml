@@ -24,13 +24,12 @@ readme = "README.rst"
 authors = [{ name = "Mira Geoscience", email = "support@mirageoscience.com" }]
 
 dynamic = ["version", "classifiers"]
-# version = "0.0.0.dev0"
 
 dependencies = [
     # Mira packages
-    "geoh5py >=0.14.0b1, ==0.14.*",
-    "las-geoh5 >=0.3.4b1, ==0.3.*",
-    "mira-omf >=3.5.0b1, ==3.5.*",
+    "geoh5py >=0.14.0rc1, ==0.14.*",
+    "las-geoh5 >=0.3.4rc1, ==0.3.*",
+    "mira-omf >=3.5.0rc1, ==3.5.*",
 ]
 
 keywords = [
