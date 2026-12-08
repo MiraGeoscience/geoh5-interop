@@ -62,6 +62,10 @@ conda-mira-rt-py314 = { features = ["py314", "mira-conda", "mira-channels", "con
 
 pylint-only = {features = ["py-default", "test", "lint"], no-default-feature = true}
 
+[constraints]
+# Conda security floors
+python = ">=3.12.16,<3.13|>=3.13.18,<3.14|>=3.14.10"  # CVE-2026-115557
+
 [feature.py-default.dependencies]
 python = "3.12.*"
 
