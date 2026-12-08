@@ -47,6 +47,10 @@ repos:
     -   id: check-copyright
         files: (^package\.rst|^LICENSE|^README(|-dev)\.rst|\.py|\.pyi)$
         exclude: (^\.|^docs/)
+    -   id: check-pixi-lock
+        args:
+        -   --pypi-feature=mira-pypi
+        -   --conda-feature=mira-conda
     -   id: prepare-commit-msg
     -   id: check-commit-msg
 -   repo: local
