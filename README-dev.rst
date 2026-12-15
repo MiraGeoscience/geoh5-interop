@@ -39,9 +39,9 @@ Install and test
 
 The shared lock covers Windows and Linux with multiple Python versions::
 
-    pixi install --locked -e pypi-mira
-    pixi run --frozen -e pypi-mira install
-    pixi run --frozen -e pypi-mira test
+    pixi install -e pypi-mira
+    pixi run -e pypi-mira install
+    pixi run -e pypi-mira test
 
 The ``install`` task installs this checkout in editable mode without changing
 locked dependencies, then checks package compatibility.
@@ -55,7 +55,7 @@ To install the local source package into Geoscience ANALYST, see `geoapps-instal
 Building documentation
 ^^^^^^^^^^^^^^^^^^^^^^
 
-This repository has no ``docs`` environment or ``build-docs`` task.
+This repository has no user-facing documentation beyond the README files.
 
 Updating dependencies
 ^^^^^^^^^^^^^^^^^^^^^
