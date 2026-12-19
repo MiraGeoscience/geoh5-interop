@@ -21,7 +21,7 @@ repos:
     -   id: pycln
         args: [--config=pyproject.toml]
 -   repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.6
+    rev: v0.17.7
     hooks:
     -   id: ruff-check
         args:
@@ -42,7 +42,7 @@ repos:
     -   id: relint
         args: [-W]  # to fail on warnings
 -   repo: https://github.com/MiraGeoscience/pre-commit-hooks
-    rev: 479d1c5c057c1341f2f3e6b3f521bbf65f9992bd
+    rev: ee5f01f7378f17d0849b4cf377b0434d38fa2b20
     hooks:
     -   id: check-copyright
         files: (^package\.rst|^LICENSE|^README(|-dev)\.rst|\.py|\.pyi)$
