@@ -27,13 +27,16 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - poetry-core >=1.8.0
-    - poetry-dynamic-versioning >=1.9, 1.*
+    - poetry-core >=2.2.1
+    - poetry-dynamic-versioning >=1.9.1, 1.*
   run:
     - python >=${{ python_min }}
-    - geoh5py >=0.13.1rc2, 0.13.*
-    - las-geoh5 >=0.3.3, 0.3.*
-    - mira-omf >=3.4.0, 3.4.*
+    - geoh5py >=0.14.0, 0.14.*
+    - las-geoh5 >=0.3.4, 0.3.*
+    - mira-omf >=3.5.0, 3.5.*
+  run_constraints:
+    # CVE-2026-115557: fixed in Python 3.12.16, 3.13.18, and 3.14.10
+    - python >=3.12.16,<3.13|>=3.13.18,<3.14|>=3.14.10
 
 tests:
   - python:
@@ -51,6 +54,7 @@ tests:
     requirements:
       run:
         - pip
+        - python ${{ python_min }}.*
   - package_contents:
       files:
         - site-packages/${{ module_name }}/_version.py

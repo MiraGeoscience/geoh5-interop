@@ -1,19 +1,24 @@
 [workspace]
-requires-pixi = ">=0.67"
+requires-pixi = ">=0.86.0"
+preview = ["pixi-build"]
+
 channels = ["https://repo.prefix.dev/conda-forge"]
 platforms = ["win-64", "linux-64"]
-preview = ["pixi-build"]
-exclude-newer = "2026-07-20"
 
-[exclude-newer]
-geoh5py = "0d"
-las-geoh5 = "0d"
-mira-omf = "0d"
+[workspace.exclude-newer]
+cutoff = "8d"
 
-[pypi-exclude-newer]
-geoh5py = "0d"
-las-geoh5 = "0d"
-mira-omf = "0d"
+[workspace.exclude-newer.exemptions]
+# from Mira sources
+geoh5py = "*"
+las-geoh5 = "*"
+mira-omf = "*"
+
+[workspace.pypi-exclude-newer.exemptions]
+# from Mira sources
+geoh5py = "*"
+las-geoh5 = "*"
+mira-omf = "*"
 
 [package.build.backend]
 name = "pixi-build-rattler-build"
@@ -23,44 +28,43 @@ channels = ["https://repo.prefix.dev/conda-forge"]
 [package.build.config]
 experimental = true
 
-[activation]
-# do not use dynamic versioning with this source editable package,
-# or version changes with each commit and pixi.lock is detected as out-of-date
-env = { POETRY_DYNAMIC_VERSIONING_OVERRIDE = "geoh5-interop=0.0.0.dev0+local" }
+[activation.env]
+PYTHONNOUSERSITE = "1"
 
 [dependencies]
-# no default Conda dependencies. See feature "self-built"
+# no default Conda dependencies. See features "mira-conda" and "conda-rt"
 
 [pypi-dependencies]
-# no default PyPI dependencies. See feature "self"
+# no default PyPI dependencies. See feature "mira-pypi"
 
 [environments]
-# use "self" to ensure dependency versions from this local package are properly unified with Conda (as per conda-rt through the solve-group)
-default = { features = ["py-default", "self", "dev", "mira-git", "test", "lint"], solve-group = "default" }
-# testing environments with lint and pytest but no additional dev dependencies
-git-mira = { features = ["py-default", "self", "mira-git", "test", "lint"], solve-group = "default" }
-git-mira-py313 = { features = ["py313", "self", "mira-git", "test", "lint"], solve-group = "py313" }
-git-mira-py314 = { features = ["py314", "self", "mira-git", "test", "lint"], solve-group = "py314" }
+default = { features = ["py-default", "dev", "mira-conda", "mira-channels", "conda-rt", "test", "lint"], solve-group = "default" }
+# Test published PyPI and Conda packages in separate solve groups.
+pypi-mira = { features = ["py-default", "mira-pypi", "mira-pypi-index", "conda-rt", "test", "lint"], solve-group = "pypi-default" }
+pypi-mira-py313 = { features = ["py313", "mira-pypi", "mira-pypi-index", "conda-rt", "test", "lint"], solve-group = "pypi-py313" }
+pypi-mira-py314 = { features = ["py314", "mira-pypi", "mira-pypi-index", "conda-rt", "test", "lint"], solve-group = "pypi-py314" }
 
-# ensures Conda packages are resolved the same way for test and runtime environments:
-# 1. share solve group with envs using "mira-git"
-# 2. do not use conda-pypi mapping for mira-channels, to keep git (PyPI) and Conda independent in same solve group
-# 3. do not use "self", not to bring in the git packages
 conda-mira = { features = ["py-default", "mira-conda", "mira-channels", "conda-rt", "test", "lint"], solve-group = "default"}
 conda-mira-py313 = { features = ["py313", "mira-conda", "mira-channels", "conda-rt", "test", "lint"], solve-group = "py313"}
 conda-mira-py314 = { features = ["py314", "mira-conda", "mira-channels", "conda-rt", "test", "lint"], solve-group = "py314"}
-# the environment for distribution, with no dev, lint or test dependencies
+
+# the environments for distribution, with no dev, lint or test dependencies
+pypi-mira-rt = { features = ["py-default", "mira-pypi", "mira-pypi-index", "conda-rt"], solve-group = "pypi-default" }
+pypi-mira-rt-py314 = { features = ["py314", "mira-pypi", "mira-pypi-index", "conda-rt"], solve-group = "pypi-py314" }
 conda-mira-rt = { features = ["py-default", "mira-conda", "mira-channels", "conda-rt"], solve-group = "default"}
+conda-mira-rt-py314 = { features = ["py314", "mira-conda", "mira-channels", "conda-rt"], solve-group = "py314"}
 
-pypi-mira-rt = ["py-default", "self", "mira-pypi-index", "conda-rt"]
+# can only use this environment once Mira dependencies are published on PyPI
+# pypi-rt = ["py-default", "mira-pypi", "conda-rt"]
 
-# uncomment below once Mira dependencies versions are published on PyPI
-pypi-rt = ["py-default", "self", "conda-rt"]
-
-# uncomment below once Mira dependencies versions are published on conda-forge
-# conda-rt = ["py-default", "self", "mira-conda", "conda-rt"]
+# can only use this environment once Mira dependencies are published on conda-forge
+# conda-rt = ["py-default", "mira-conda", "conda-rt"]
 
 pylint-only = {features = ["py-default", "test", "lint"], no-default-feature = true}
+
+[constraints]
+# Conda security floors
+python = ">=3.12.16,<3.13|>=3.13.18,<3.14|>=3.14.10"  # CVE-2026-115557
 
 [feature.py-default.dependencies]
 python = "3.12.*"
@@ -71,34 +75,31 @@ python = "3.13.*"
 [feature.py314.dependencies]
 python = "3.14.*"
 
-[feature.self.pypi-dependencies]
-geoh5-interop = {path = ".", editable = true}
-
-# [feature.self-built.dependencies]
-# geoh5-interop = {path = "."}
-
 [feature.mira-pypi-index.pypi-options]
 # private PyPI index still needed to resolve non-published versions and unify with Conda packages
+# Authenticate for this private PyPI index first; see README-dev.rst.
 extra-index-urls = [
-    "https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple"
+    "https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple",
 ]
 
 [feature.mira-channels]
-# Authenticate beforehand to access private channels:
-#    pixi auth login --username <user@mirageoscience.com> --password <user-token> mirageoscienceltd.jfrog.io
+# Authenticate for this private Conda channel first; see README-dev.rst.
 channels = [
     "https://mirageoscienceltd.jfrog.io/artifactory/api/conda/public-noremote-conda-dev",
 ]
 
 [feature.mira-conda.dependencies]
-geoh5py = ">=0.13.1rc2, 0.13.*"
-las-geoh5 = ">=0.3.3, 0.3.*"
-mira-omf = ">=3.4.0, 3.4.*"
+geoh5py = ">=0.14.0, 0.14.*"
+las-geoh5 = ">=0.3.4, 0.3.*"
+mira-omf = ">=3.5.0, 3.5.*"
 
-[feature.mira-git.pypi-dependencies]
-geoh5py = { git = "https://github.com/MiraGeoscience/geoh5py.git", rev = "main" }
-las-geoh5 = { git = "https://github.com/MiraGeoscience/las-geoh5.git", rev = "main" }
-mira-omf = { git = "https://github.com/MiraGeoscience/omf.git", rev = "main" }
+[feature.mira-pypi.pypi-dependencies]
+geoh5py = ">=0.14.0, ==0.14.*"
+# geoh5py = { git = "https://github.com/MiraGeoscience/geoh5py.git", rev = "release/ga-4.9" }
+las-geoh5 = ">=0.3.4, ==0.3.*"
+# las-geoh5 = { git = "https://github.com/MiraGeoscience/las-geoh5.git", rev = "release/ga-4.9" }
+mira-omf = ">=3.5.0, ==3.5.*"
+# mira-omf = { git = "https://github.com/MiraGeoscience/omf.git", rev = "release/ga-4.9" }
 
 [feature.conda-rt.dependencies]
 # runtime dependencies, except Mira packages
@@ -107,11 +108,11 @@ mira-omf = { git = "https://github.com/MiraGeoscience/omf.git", rev = "main" }
 [feature.dev.dependencies]
 docutils = "*"
 ipython = "*"
-pixi-pycharm = ">=0.0.10,<0.0.11"
+pixi-pycharm = "*"
 pygments = "*"
 
 [feature.dev.tasks]
-repl = {description = "Launch interactive Python shell (IPython)", cmd = "ipython"}
+repl = "ipython"
 
 [feature.test.dependencies]
 packaging = "*"
@@ -126,12 +127,18 @@ pylint = "4.*"
 lint = {cmd = "pylint", description = "Run pylint"}
 
 [feature.test.tasks]
-test = {cmd = "pytest --cov --cov-report=xml", description = "Run pytest with coverage reporting"}
+test = {cmd = "python -m pytest --cov --cov-report=xml", description = "Run pytest with coverage reporting"}
+
+[tasks]
+install = {cmd = "uv pip install --python \"$CONDA_PREFIX\" --no-deps --editable . && python scripts/check_dependencies.py", description = "Install the local package and check dependency compatibility"}
 
 [tasks.test-pyvers]
 description = "Run tests across all Python versions"
 depends-on = [
-    {task = "test", environment = "git-mira"},
-    {task = "test", environment = "git-mira-py313"},
-    {task = "test", environment = "git-mira-py314"},
+    {task = "test", environment = "pypi-mira"},
+    {task = "test", environment = "pypi-mira-py313"},
+    {task = "test", environment = "pypi-mira-py314"},
+    {task = "test", environment = "conda-mira"},
+    {task = "test", environment = "conda-mira-py313"},
+    {task = "test", environment = "conda-mira-py314"},
 ]

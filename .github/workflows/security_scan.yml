@@ -24,20 +24,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  call-workflow-zizmor-advanced-security:
-    name: Zizmor analysis (advanced security)
-    if: ${{ github.event_name != 'pull_request' }}
+  zizmor:
+    name: Zizmor analysis
     permissions:
       security-events: write
       contents: read
       actions: read
-    uses: MiraGeoscience/CI-tools/.github/workflows/reusable-zizmor-advanced-security.yml@v3
-
-  call-workflow-zizmor-annotate:
-    name: Zizmor analysis (annotate)
-    if: ${{ github.event_name == 'pull_request' }}
-    permissions:
-      checks: write
-      contents: read
-      actions: read
-    uses: MiraGeoscience/CI-tools/.github/workflows/reusable-zizmor-annotate.yml@v3
+    uses: MiraGeoscience/CI-tools/.github/workflows/reusable-zizmor.yml@4a000ba323d8818b874c907dd7cfb3b29960cba4 # v4.1.0

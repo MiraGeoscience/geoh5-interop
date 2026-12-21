@@ -27,6 +27,8 @@ This meta-package collects the following packages:
 
 See the individual package documentation for more information.
 
+See ``README-dev.rst`` for instructions on how to set up a development environment.
+
 Installation
 ------------
 
@@ -41,6 +43,8 @@ License
 -------
 
 MIT License
+
+Copyright (c) 2024-2026 Mira Geoscience Ltd.
 
 Permission is hereby granted, free of charge, to any person obtaining a
 copy of this software and associated documentation files (the
@@ -61,8 +65,6 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
 TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-
-Copyright
----------
-
-Copyright (c) 2024-2026 Mira Geoscience Ltd.
+Trademarks
+^^^^^^^^^^
+"Python" and the Python logos are trademarks or registered trademarks of the Python Software Foundation.
