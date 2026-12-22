@@ -27,9 +27,9 @@ dynamic = ["version", "classifiers"]
 
 dependencies = [
     # Mira packages
-    "geoh5py >=0.14.0rc1, ==0.14.*",
-    "las-geoh5 >=0.3.4rc1, ==0.3.*",
-    "mira-omf >=3.5.0rc1, ==3.5.*",
+    "geoh5py >=0.14.0, ==0.14.*",
+    "las-geoh5 >=0.3.4, ==0.3.*",
+    "mira-omf >=3.5.0, ==3.5.*",
 ]
 
 keywords = [
