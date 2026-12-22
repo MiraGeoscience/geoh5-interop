@@ -1385,6 +1385,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/typing_extensions-4.16.0-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/zipp-4.1.2-pyh5ded981_0.conda
+      - pypi: git+https://github.com/MiraGeoscience/geoh5py.git?rev=develop#47add036d61e7ef651235699ad6e66ea5b37c10b
+      - pypi: git+https://github.com/MiraGeoscience/las-geoh5.git?rev=develop#f3927bf132c013cbf045cbe81da9f832da97aef8
+      - pypi: git+https://github.com/MiraGeoscience/omf.git?rev=develop#c685db131a37206ab153c547f6e798367333883f
       - pypi: https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/0d/76/941cc9f73529988688a665a5c0ecff1112b3d95ab48f81db5f7606f522d3/pydantic_core-2.41.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/3a/30/d1c94066343a98bb2cea40120873193a4fed68c4ad7f8935c11caf74c681/h5py-3.15.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
@@ -1401,9 +1404,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/df/cb/e1da7e340586a078404c7e4328bfefc930867ace8a9a55916fd220cf9547/standard_imghdr-3.13.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/e6/99/fdf65cc539e266ab93546c261bdf98411fe165c6e4e13f9dbf597097192b/pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/geoh5py/0.14.0/geoh5py-0.14.0-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/las-geoh5/0.3.4/las_geoh5-0.3.4-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/mira-omf/3.5.0/mira_omf-3.5.0-py3-none-any.whl
       win-64:
       - conda: https://repo.prefix.dev/conda-forge/noarch/ca-certificates-2026.11.20-h4c7d964_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/colorama-0.4.6-pyhd8ed1ab_1.conda
@@ -1445,6 +1445,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc14_runtime-14.52.37029-hfcedb63_45.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_45.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/yaml-0.2.7-h7a3f0e1_0.conda
+      - pypi: git+https://github.com/MiraGeoscience/geoh5py.git?rev=develop#47add036d61e7ef651235699ad6e66ea5b37c10b
+      - pypi: git+https://github.com/MiraGeoscience/las-geoh5.git?rev=develop#f3927bf132c013cbf045cbe81da9f832da97aef8
+      - pypi: git+https://github.com/MiraGeoscience/omf.git?rev=develop#c685db131a37206ab153c547f6e798367333883f
       - pypi: https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/3e/b9/3766cc361d93edb2ce81e2e1f87dd98f314d7d513877a342d31b30741680/pypng-0.20220715.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/5a/87/b70ad306ebb6f9b585f114d0ac2137d792b48be34d732d60e597c2f8465a/pydantic-2.12.5-py3-none-any.whl
@@ -1461,9 +1464,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/df/cb/e1da7e340586a078404c7e4328bfefc930867ace8a9a55916fd220cf9547/standard_imghdr-3.13.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/geoh5py/0.14.0/geoh5py-0.14.0-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/las-geoh5/0.3.4/las_geoh5-0.3.4-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/mira-omf/3.5.0/mira_omf-3.5.0-py3-none-any.whl
   pypi-mira-py313:
     channels:
     - url: https://repo.prefix.dev/conda-forge/
@@ -1517,6 +1517,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/typing_extensions-4.16.0-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/zipp-4.1.2-pyh5ded981_0.conda
+      - pypi: git+https://github.com/MiraGeoscience/geoh5py.git?rev=develop#47add036d61e7ef651235699ad6e66ea5b37c10b
+      - pypi: git+https://github.com/MiraGeoscience/las-geoh5.git?rev=develop#f3927bf132c013cbf045cbe81da9f832da97aef8
+      - pypi: git+https://github.com/MiraGeoscience/omf.git?rev=develop#c685db131a37206ab153c547f6e798367333883f
       - pypi: https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/3e/b9/3766cc361d93edb2ce81e2e1f87dd98f314d7d513877a342d31b30741680/pypng-0.20220715.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/5a/87/b70ad306ebb6f9b585f114d0ac2137d792b48be34d732d60e597c2f8465a/pydantic-2.12.5-py3-none-any.whl
@@ -1533,9 +1536,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/df/cb/e1da7e340586a078404c7e4328bfefc930867ace8a9a55916fd220cf9547/standard_imghdr-3.13.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ef/fe/f5cdaa2d1c4086e757430f368c271a58ee29cfe7378e7ae7b9d964015c25/pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/geoh5py/0.14.0/geoh5py-0.14.0-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/las-geoh5/0.3.4/las_geoh5-0.3.4-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/mira-omf/3.5.0/mira_omf-3.5.0-py3-none-any.whl
       win-64:
       - conda: https://repo.prefix.dev/conda-forge/noarch/ca-certificates-2026.11.20-h4c7d964_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/colorama-0.4.6-pyhd8ed1ab_1.conda
@@ -1578,6 +1578,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc14_runtime-14.52.37029-hfcedb63_45.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_45.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/yaml-0.2.7-h7a3f0e1_0.conda
+      - pypi: git+https://github.com/MiraGeoscience/geoh5py.git?rev=develop#47add036d61e7ef651235699ad6e66ea5b37c10b
+      - pypi: git+https://github.com/MiraGeoscience/las-geoh5.git?rev=develop#f3927bf132c013cbf045cbe81da9f832da97aef8
+      - pypi: git+https://github.com/MiraGeoscience/omf.git?rev=develop#c685db131a37206ab153c547f6e798367333883f
       - pypi: https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/3e/b9/3766cc361d93edb2ce81e2e1f87dd98f314d7d513877a342d31b30741680/pypng-0.20220715.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/5a/87/b70ad306ebb6f9b585f114d0ac2137d792b48be34d732d60e597c2f8465a/pydantic-2.12.5-py3-none-any.whl
@@ -1594,9 +1597,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/df/cb/e1da7e340586a078404c7e4328bfefc930867ace8a9a55916fd220cf9547/standard_imghdr-3.13.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/e5/ea/fbb258a98863f99befb10ed727152b4ae659f322e1d9c0576f8a62754e81/h5py-3.15.1-cp313-cp313-win_amd64.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/geoh5py/0.14.0/geoh5py-0.14.0-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/las-geoh5/0.3.4/las_geoh5-0.3.4-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/mira-omf/3.5.0/mira_omf-3.5.0-py3-none-any.whl
   pypi-mira-py314:
     channels:
     - url: https://repo.prefix.dev/conda-forge/
@@ -1650,6 +1650,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/typing_extensions-4.16.0-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/zipp-4.1.2-pyh5ded981_0.conda
+      - pypi: git+https://github.com/MiraGeoscience/geoh5py.git?rev=develop#47add036d61e7ef651235699ad6e66ea5b37c10b
+      - pypi: git+https://github.com/MiraGeoscience/las-geoh5.git?rev=develop#f3927bf132c013cbf045cbe81da9f832da97aef8
+      - pypi: git+https://github.com/MiraGeoscience/omf.git?rev=develop#c685db131a37206ab153c547f6e798367333883f
       - pypi: https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/1d/f2/1371707ce438ba9a43f9d24089828494ec6f9396e28cd7903aa704dd6306/pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/33/5d/65c619e195e0b5e54ea5a95c1bb600c8ff8715e0d09676e4cce56d89f492/h5py-3.15.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
@@ -1666,9 +1669,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/df/cb/e1da7e340586a078404c7e4328bfefc930867ace8a9a55916fd220cf9547/standard_imghdr-3.13.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f3/eb/ebffaa97dc55502df69584a8f0dcf07f69a3e0b3e2323670a2722db9aa39/numpy-2.4.6-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/geoh5py/0.14.0/geoh5py-0.14.0-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/las-geoh5/0.3.4/las_geoh5-0.3.4-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/mira-omf/3.5.0/mira_omf-3.5.0-py3-none-any.whl
       win-64:
       - conda: https://repo.prefix.dev/conda-forge/noarch/ca-certificates-2026.11.20-h4c7d964_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/colorama-0.4.6-pyhd8ed1ab_1.conda
@@ -1712,6 +1712,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_45.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/yaml-0.2.7-h7a3f0e1_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/zstd-1.6.0-h49982e4_0.conda
+      - pypi: git+https://github.com/MiraGeoscience/geoh5py.git?rev=develop#47add036d61e7ef651235699ad6e66ea5b37c10b
+      - pypi: git+https://github.com/MiraGeoscience/las-geoh5.git?rev=develop#f3927bf132c013cbf045cbe81da9f832da97aef8
+      - pypi: git+https://github.com/MiraGeoscience/omf.git?rev=develop#c685db131a37206ab153c547f6e798367333883f
       - pypi: https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/3e/b9/3766cc361d93edb2ce81e2e1f87dd98f314d7d513877a342d31b30741680/pypng-0.20220715.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/48/5d/56ba7b24e9557f99c9237e29f5c09913c81eeb2f3217e40e922353668092/pydantic_core-2.41.5-cp314-cp314-win_amd64.whl
@@ -1728,9 +1731,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/df/ac/46de6dda46478f7942f839e094970be2d4a861e005c4b3bf07c92e291a09/numpy-2.4.6-cp314-cp314-win_amd64.whl
       - pypi: https://files.pythonhosted.org/packages/df/cb/e1da7e340586a078404c7e4328bfefc930867ace8a9a55916fd220cf9547/standard_imghdr-3.13.0-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/geoh5py/0.14.0/geoh5py-0.14.0-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/las-geoh5/0.3.4/las_geoh5-0.3.4-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/mira-omf/3.5.0/mira_omf-3.5.0-py3-none-any.whl
   pypi-mira-rt:
     channels:
     - url: https://repo.prefix.dev/conda-forge/
@@ -1762,6 +1762,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/typing_extensions-4.16.0-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
+      - pypi: git+https://github.com/MiraGeoscience/geoh5py.git?rev=develop#47add036d61e7ef651235699ad6e66ea5b37c10b
+      - pypi: git+https://github.com/MiraGeoscience/las-geoh5.git?rev=develop#f3927bf132c013cbf045cbe81da9f832da97aef8
+      - pypi: git+https://github.com/MiraGeoscience/omf.git?rev=develop#c685db131a37206ab153c547f6e798367333883f
       - pypi: https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/0d/76/941cc9f73529988688a665a5c0ecff1112b3d95ab48f81db5f7606f522d3/pydantic_core-2.41.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/3a/30/d1c94066343a98bb2cea40120873193a4fed68c4ad7f8935c11caf74c681/h5py-3.15.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
@@ -1778,9 +1781,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/df/cb/e1da7e340586a078404c7e4328bfefc930867ace8a9a55916fd220cf9547/standard_imghdr-3.13.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/e6/99/fdf65cc539e266ab93546c261bdf98411fe165c6e4e13f9dbf597097192b/pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/geoh5py/0.14.0/geoh5py-0.14.0-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/las-geoh5/0.3.4/las_geoh5-0.3.4-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/mira-omf/3.5.0/mira_omf-3.5.0-py3-none-any.whl
       win-64:
       - conda: https://repo.prefix.dev/conda-forge/noarch/ca-certificates-2026.11.20-h4c7d964_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/colorama-0.4.6-pyhd8ed1ab_1.conda
@@ -1800,6 +1800,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc-14.5-h17caf24_45.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc14_runtime-14.52.37029-hfcedb63_45.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_45.conda
+      - pypi: git+https://github.com/MiraGeoscience/geoh5py.git?rev=develop#47add036d61e7ef651235699ad6e66ea5b37c10b
+      - pypi: git+https://github.com/MiraGeoscience/las-geoh5.git?rev=develop#f3927bf132c013cbf045cbe81da9f832da97aef8
+      - pypi: git+https://github.com/MiraGeoscience/omf.git?rev=develop#c685db131a37206ab153c547f6e798367333883f
       - pypi: https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/3e/b9/3766cc361d93edb2ce81e2e1f87dd98f314d7d513877a342d31b30741680/pypng-0.20220715.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/5a/87/b70ad306ebb6f9b585f114d0ac2137d792b48be34d732d60e597c2f8465a/pydantic-2.12.5-py3-none-any.whl
@@ -1816,9 +1819,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/df/cb/e1da7e340586a078404c7e4328bfefc930867ace8a9a55916fd220cf9547/standard_imghdr-3.13.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/geoh5py/0.14.0/geoh5py-0.14.0-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/las-geoh5/0.3.4/las_geoh5-0.3.4-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/mira-omf/3.5.0/mira_omf-3.5.0-py3-none-any.whl
   pypi-mira-rt-py314:
     channels:
     - url: https://repo.prefix.dev/conda-forge/
@@ -1850,6 +1850,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/python_abi-3.14-9_cp314.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/typing_extensions-4.16.0-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
+      - pypi: git+https://github.com/MiraGeoscience/geoh5py.git?rev=develop#47add036d61e7ef651235699ad6e66ea5b37c10b
+      - pypi: git+https://github.com/MiraGeoscience/las-geoh5.git?rev=develop#f3927bf132c013cbf045cbe81da9f832da97aef8
+      - pypi: git+https://github.com/MiraGeoscience/omf.git?rev=develop#c685db131a37206ab153c547f6e798367333883f
       - pypi: https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/1d/f2/1371707ce438ba9a43f9d24089828494ec6f9396e28cd7903aa704dd6306/pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/33/5d/65c619e195e0b5e54ea5a95c1bb600c8ff8715e0d09676e4cce56d89f492/h5py-3.15.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
@@ -1866,9 +1869,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/df/cb/e1da7e340586a078404c7e4328bfefc930867ace8a9a55916fd220cf9547/standard_imghdr-3.13.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f3/eb/ebffaa97dc55502df69584a8f0dcf07f69a3e0b3e2323670a2722db9aa39/numpy-2.4.6-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/geoh5py/0.14.0/geoh5py-0.14.0-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/las-geoh5/0.3.4/las_geoh5-0.3.4-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/mira-omf/3.5.0/mira_omf-3.5.0-py3-none-any.whl
       win-64:
       - conda: https://repo.prefix.dev/conda-forge/noarch/ca-certificates-2026.11.20-h4c7d964_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/colorama-0.4.6-pyhd8ed1ab_1.conda
@@ -1891,6 +1891,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc14_runtime-14.52.37029-hfcedb63_45.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_45.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/zstd-1.6.0-h49982e4_0.conda
+      - pypi: git+https://github.com/MiraGeoscience/geoh5py.git?rev=develop#47add036d61e7ef651235699ad6e66ea5b37c10b
+      - pypi: git+https://github.com/MiraGeoscience/las-geoh5.git?rev=develop#f3927bf132c013cbf045cbe81da9f832da97aef8
+      - pypi: git+https://github.com/MiraGeoscience/omf.git?rev=develop#c685db131a37206ab153c547f6e798367333883f
       - pypi: https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/3e/b9/3766cc361d93edb2ce81e2e1f87dd98f314d7d513877a342d31b30741680/pypng-0.20220715.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/48/5d/56ba7b24e9557f99c9237e29f5c09913c81eeb2f3217e40e922353668092/pydantic_core-2.41.5-cp314-cp314-win_amd64.whl
@@ -1907,9 +1910,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/df/ac/46de6dda46478f7942f839e094970be2d4a861e005c4b3bf07c92e291a09/numpy-2.4.6-cp314-cp314-win_amd64.whl
       - pypi: https://files.pythonhosted.org/packages/df/cb/e1da7e340586a078404c7e4328bfefc930867ace8a9a55916fd220cf9547/standard_imghdr-3.13.0-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/geoh5py/0.14.0/geoh5py-0.14.0-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/las-geoh5/0.3.4/las_geoh5-0.3.4-py3-none-any.whl
-      - pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/mira-omf/3.5.0/mira_omf-3.5.0-py3-none-any.whl
 packages:
 - conda: https://mirageoscienceltd.jfrog.io/artifactory/api/conda/public-noremote-conda-dev/noarch/geoh5py-0.14.0-pyh4616a5c_0.conda
   sha256: 44d9b56d9ae19bd82bc72fd02025f03381cfa181e60ed66d01ebf3d3715b5ea9
@@ -5927,6 +5927,39 @@ packages:
     - zstd >=1.6.0,<1.7.0a0
   size: 368181
   timestamp: 1795494307922
+- pypi: git+https://github.com/MiraGeoscience/geoh5py.git?rev=develop#47add036d61e7ef651235699ad6e66ea5b37c10b
+  name: geoh5py
+  version: 0.14.1.dev40+47add036
+  requires_dist:
+  - pillow==13.*
+  - defusedxml>=0.7.1,<0.8
+  - h5py==3.15.*
+  - numpy==2.4.*
+  - psutil>=7.2.2,<7.3
+  - pydantic==2.12.*
+  requires_python: '>=3.12,<3.15'
+- pypi: git+https://github.com/MiraGeoscience/las-geoh5.git?rev=develop#f3927bf132c013cbf045cbe81da9f832da97aef8
+  name: las-geoh5
+  version: 0.3.5.dev17+f3927bf
+  requires_dist:
+  - geoh5py @ git+https://github.com/MiraGeoscience/geoh5py.git@develop
+  - lasio>=0.33,<0.35
+  - numpy==2.4.*
+  - pydantic==2.12.*
+  - tqdm>=4.66.1,<5
+  requires_python: '>=3.12,<3.15'
+- pypi: git+https://github.com/MiraGeoscience/omf.git?rev=develop#c685db131a37206ab153c547f6e798367333883f
+  name: mira-omf
+  version: 3.5.1.dev6+c685db1
+  requires_dist:
+  - geoh5py @ git+https://github.com/MiraGeoscience/geoh5py.git@develop
+  - numpy>=2.4.0,<2.5
+  - properties==0.6.*
+  - pypng==0.20220715.*
+  - six>=1.16,<2
+  - standard-imghdr>=3.13,<3.14
+  - vectormath>=0.2,<0.3
+  requires_python: '>=3.12,<3.15'
 - pypi: https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl
   name: defusedxml
   version: 0.7.1
@@ -6414,42 +6447,3 @@ packages:
   - trove-classifiers>=2024.10.12 ; extra == 'tests'
   - defusedxml ; extra == 'xmp'
   requires_python: '>=3.11'
-- pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/geoh5py/0.14.0/geoh5py-0.14.0-py3-none-any.whl
-  name: geoh5py
-  version: 0.14.0
-  sha256: a47e654d51229dece7f8a217d202e571b1ae60964caab13079249e5c3d9cb793
-  index: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple
-  requires_dist:
-  - pillow==13.*
-  - defusedxml>=0.7.1,<0.8
-  - h5py==3.15.*
-  - numpy==2.4.*
-  - psutil>=7.2.2,<7.3
-  - pydantic==2.12.*
-  requires_python: '>=3.12,<3.15'
-- pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/las-geoh5/0.3.4/las_geoh5-0.3.4-py3-none-any.whl
-  name: las-geoh5
-  version: 0.3.4
-  sha256: 44bab0ba27941390232f7c8a735f9a44688a3db100d7ba7d649d8d4600f57719
-  index: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple
-  requires_dist:
-  - geoh5py>=0.14.0rc1,<0.15
-  - lasio>=0.33,<0.35
-  - numpy==2.4.*
-  - pydantic==2.12.*
-  - tqdm>=4.66.1,<5
-  requires_python: '>=3.12,<3.15'
-- pypi: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/mira-omf/3.5.0/mira_omf-3.5.0-py3-none-any.whl
-  name: mira-omf
-  version: 3.5.0
-  sha256: 35f4f960fed2f2087555e8a00a8ce57bf0335008f6558a12f72fa3786ba4123c
-  index: https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple
-  requires_dist:
-  - geoh5py>=0.14.0rc1,<0.15
-  - numpy>=2.4.0,<2.5
-  - properties==0.6.*
-  - pypng==0.20220715.*
-  - six>=1.16,<2
-  - standard-imghdr>=3.13,<3.14
-  - vectormath>=0.2,<0.3
-  requires_python: '>=3.12,<3.15'
