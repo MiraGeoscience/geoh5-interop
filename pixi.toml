@@ -95,11 +95,11 @@ mira-omf = ">=3.5.0, 3.5.*"
 
 [feature.mira-pypi.pypi-dependencies]
 geoh5py = ">=0.14.0, ==0.14.*"
-# geoh5py = { git = "https://github.com/MiraGeoscience/geoh5py.git", rev = "release/ga-4.9" }
+# geoh5py = { git = "https://github.com/MiraGeoscience/geoh5py.git", rev = "v0.14.0" }
 las-geoh5 = ">=0.3.4, ==0.3.*"
-# las-geoh5 = { git = "https://github.com/MiraGeoscience/las-geoh5.git", rev = "release/ga-4.9" }
+# las-geoh5 = { git = "https://github.com/MiraGeoscience/las-geoh5.git", rev = "v0.3.4" }
 mira-omf = ">=3.5.0, ==3.5.*"
-# mira-omf = { git = "https://github.com/MiraGeoscience/omf.git", rev = "release/ga-4.9" }
+# mira-omf = { git = "https://github.com/MiraGeoscience/omf.git", rev = "v3.5.0" }
 
 [feature.conda-rt.dependencies]
 # runtime dependencies, except Mira packages
